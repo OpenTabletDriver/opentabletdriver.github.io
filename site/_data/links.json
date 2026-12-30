@@ -26,10 +26,13 @@
       "latest": "https://github.com/X9VoiD/vmulti-bin/releases/latest"
     },
     "VMultiModePlugin": {
-      "wiki": "https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode"
+      "wiki": "https://github.com/Kuuuube/VoiDPlugins/wiki/VMultiMode"
     },
     "WindowsInkPlugin": {
-      "wiki": "https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk"
+      "wiki": "https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsInk"
+    },
+    "WindowsPenPointerPlugin": {
+      "wiki": "https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsPenPointer"
     },
     "Microsoft": {
       "AdjustUAC": "https://learn.microsoft.com/en-us/mem/intune/user-help/you-need-to-enable-uac-windows#adjust-protection-level",

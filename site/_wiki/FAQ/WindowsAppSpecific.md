@@ -52,7 +52,7 @@ There is **NO** fix for this. All other drivers that rely on VMulti to send inpu
 
 ## Art Programs
 
-> Use [Windows Ink]({{ site.data.links.external.WindowsInkPlugin.wiki }}) plugin to
+> Use [Windows Ink]({{ site.data.links.external.WindowsInkPlugin.wiki }}) plugin or [Windows Pen Pointer]({{ site.data.links.external.WindowsPenPointerPlugin.wiki }}) plugin to
 enable pressure support. OpenTabletDriver does not support the WinTab API.
 {:.alert-warning}
 

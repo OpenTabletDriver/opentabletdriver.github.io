@@ -31,6 +31,9 @@
     "WindowsInkPlugin": {
       "wiki": "https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsInk"
     },
+    "WindowsPenPointerPlugin": {
+      "wiki": "https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsPenPointer"
+    },
     "Microsoft": {
       "AdjustUAC": "https://learn.microsoft.com/en-us/mem/intune/user-help/you-need-to-enable-uac-windows#adjust-protection-level",
       "DotnetLinuxPackageMixup": "https://learn.microsoft.com/en-us/dotnet/core/install/linux-package-mixup#solutions",

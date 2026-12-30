@@ -157,3 +157,9 @@ No need to restart the application.
 2. Go to <kbd>Edit</kbd> ⇒ <kbd>ArtRage Preferences</kbd> ⇒ <kbd>Input Device</kbd>
 3. Uncheck <kbd>Use WinTab</kbd>
 4. Click <kbd>OK</kbd>, then restart ArtRage
+
+### ZBrush
+
+1. Open ZBrush
+2. Go to <kbd>Preferences</kbd> ⇒ <kbd>Tablet</kbd> ⇒ <kbd>Tablet Driver API</kbd>
+3. Choose <kbd>Stylus</kbd> if you're using the Windows Ink plugin or <kbd>WM_Event</kbd> if you're using the Windows Pen Pointer plugin
